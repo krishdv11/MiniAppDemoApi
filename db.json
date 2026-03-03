@@ -1,37 +1,37 @@
 {
   "services": [
     {
-      "id": "1",
+      "id": 1,
       "title": "Welcome Offer",
       "description": "Get 20% cashback on your first transaction.",
       "imageUrl": "https://picsum.photos/id/1015/600/300"
     },
     {
-      "id": "2",
+      "id": 2,
       "title": "Shopping Deals",
       "description": "Exclusive discounts on top brands.",
       "imageUrl": "https://picsum.photos/id/1018/600/300"
     },
     {
-      "id": "3",
+      "id": 3,
       "title": "Travel Bonanza",
       "description": "Flat ₹1500 off on flight bookings.",
       "imageUrl": "https://picsum.photos/id/1019/600/300"
     },
     {
-      "id": "4",
+      "id": 4,
       "title": "Food Festival",
       "description": "Order now and save up to 40%.",
       "imageUrl": "https://picsum.photos/id/1020/600/300"
     },
     {
-      "id": "5",
+      "id": 5,
       "title": "Entertainment Pack",
       "description": "Stream unlimited movies & shows.",
       "imageUrl": "https://picsum.photos/id/1024/600/300"
     },
     {
-      "id": "6",
+      "id": 6,
       "title": "Finance Booster",
       "description": "Instant personal loans at low interest.",
       "imageUrl": "https://picsum.photos/id/1035/600/300"

@@ -1,9 +1,15 @@
 # MiniApp Demo API
 
-This repository hosts demo banner data for MiniAppAndroidSDK using JSON Server.
+Public demo API for MiniAppAndroidSDK.
 
-Public API endpoint:
+Base URL:
 
-https://my-json-server.typicode.com/krishdv11/MiniAppDemoApi/services
+https://my-json-server.typicode.com/krishdv11/miniapp-demo-api/
 
-No backend setup required.
+Endpoint:
+
+/services
+
+Supports pagination:
+
+?_page=1&_limit=2
