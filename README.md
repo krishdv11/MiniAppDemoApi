@@ -12,4 +12,4 @@ Endpoint:
 
 Supports pagination:
 
-?_page=1&_limit=2
+?_page=1&_limit=10
