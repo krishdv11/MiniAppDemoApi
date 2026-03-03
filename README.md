@@ -4,12 +4,8 @@ Public demo API for MiniAppAndroidSDK.
 
 Base URL:
 
-https://my-json-server.typicode.com/krishdv11/miniapp-demo-api/
+https://my-json-server.typicode.com/krishdv11/MiniAppDemoApi/services
 
-Endpoint:
-
-/services
-
-Supports pagination:
+Pagination example:
 
 ?_page=1&_limit=10
